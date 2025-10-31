@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Listing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="categoryTitle"></h1>
+    <div class="filter-box">
+      <label for="priceFilter">Filter by Price:</label>
+      <select id="priceFilter" onchange="filterProducts()">
+        <option value="all">All</option>
+        <option value="low">Below ₹2000</option>
+        <option value="mid">₹2000 - ₹10000</option>
+        <option value="high">Above ₹10000</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="productContainer" class="product-grid"></main>
+
+  <footer>
+    <p>© 2025 My E-Commerce Store</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
